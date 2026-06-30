@@ -1,0 +1,23 @@
+{
+  "name": "smart-route-optimizer",
+  "version": "1.0.0",
+  "description": "An interactive DSA pathfinding visualizer on real-world OpenStreetMap graphs",
+  "main": "app.js",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "keywords": [
+    "dsa",
+    "algorithms",
+    "pathfinding",
+    "openstreetmap",
+    "quadtree",
+    "dijkstra"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
